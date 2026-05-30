@@ -1,0 +1,1088 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    overflow-x: hidden;
+}
+.containera{
+    background-color: black;
+    min-height: 100vh;
+    font-size: 20px;
+}
+.containera a:hover{
+   color: lightblue !important;
+}
+.butt{
+    padding: 10px;
+    background-color: gray;
+    color: white;
+}
+.space{
+
+padding-left: 4.5rem!important;
+margin-left: 20px;
+}
+
+.con{
+    margin-left: 85px;
+    padding-left: 50px;
+      padding-right: 50px;
+      border-radius: 30px;
+      border: 0px;
+      border-top:1px solid white;
+
+}
+.shape{
+    width:50px;
+    height:50px;
+    background-color:red;
+   clip-path: ellipse(40% 50%);
+  shape-outside: ellipse(45% 50%);
+}
+ .shape h4{
+    width:100px;
+    height:100px;
+    background-color:blue;
+    margin-left:20px
+}
+.afte::first-letter{
+font-size: 40px;
+}
+
+/* ----------------------------------full stack */
+
+section{
+    background-color: black;
+  
+  
+}
+.blur1{
+    position: absolute;
+}
+
+.circle{
+    width: 30px;
+    height: 30px;
+    opacity: 0.6;
+    border-radius: 50%;
+    background: white;
+    filter: blur(10px);
+   
+}  
+.circle1{
+     width: 10px;
+    height: 10px;
+    opacity: 0.2;
+    border-radius: 50%;
+    background: white;
+     position: relative;
+    top: 10px;
+} 
+ .circle2{
+     width: 10px;
+    height: 10px;
+    opacity: 0.2;
+    border-radius: 50%;
+    background: white;
+    position: relative;
+    left: 40px;
+    top: -34px;
+ }
+   .circle3{
+     width: 10px;
+    height: 10px;
+    opacity: 0.2;
+    border-radius: 50%;
+    background: white;
+    position: relative;
+    left: 29px;
+    top: -21px;
+   }      
+
+   .circle4{
+  width: 10px;
+    height: 10px;
+    opacity: 0.2;
+    border-radius: 50%;
+    background: white;
+    position: relative;
+    /* left: 20px; */
+    top: -80px;
+   }
+    .circle5{
+  width: 10px;
+    height: 10px;
+    opacity: 0.2;
+    border-radius: 50%;
+    background: white;
+    position: relative;
+    left: 22px;
+    top: -88px;
+   }
+    
+/*--------------------------------home */
+.karthi{
+    width: 50%;
+    padding: 70px 50px;
+    /* padding-top: 30px; */
+    position: relative;
+    animation: karthika 2s ease-in-out;
+    
+}
+@keyframes karthika {
+    from{
+     left: -70%;
+
+    }
+    to{
+left: 0px;
+    }
+    
+}
+
+.home{
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    background-color: black;
+    color: white;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+.karthi button{
+    padding: 10px;
+    width: 40%;
+    border: none;
+    color: white;
+    font-size: 25px;
+    background-color:aqua;
+    border-top-left-radius:40px;
+    border-bottom-right-radius:40px;     
+    margin-top: 25px                                                 0px;
+}
+
+.karthi button:hover{
+    background-color:black;
+    box-shadow:0px 4px 5px lightgray,0px 6px 5px lightcoral;
+    
+}
+.karthi i{
+   
+    padding: 10px;
+    color:white;
+
+}
+.karthi h2{
+    font-size: 50px;
+}
+.karthi p{
+    font-size: 18px;
+    margin-top: 25px;
+    line-height: 25px;
+}
+.group{
+    width: 300px;
+    height: 300px;
+}
+.karth{
+    width: 300px;
+    height: 350px;
+    border-radius: 0px;
+    position: relative;
+    margin-top: 50px;
+    
+    /* top: -10px; */
+    animation: imagekar 2s ease-in-out;
+     
+}
+.karthika{
+    width: 50%;
+}
+
+
+.trian{
+    display: flex;
+}
+@keyframes imagekar {
+    from{
+     right: -70%;
+
+    }
+    to{
+right: 0px;
+    }
+    
+}
+
+
+
+
+/* ----------------------------------about */
+.square{
+    background-color:black;
+    display: flex;
+    color: white;
+    gap: 50px;
+    justify-content: space-between;
+      padding: 90px;
+}
+
+.square .doubsquare{
+   width: 120px;
+    height: 110px;
+    margin-left: 50px;
+    
+}
+.vector{
+    width:300px;
+     
+    animation: spin 3s linear ;
+}
+.diet{
+      margin-left: 90px;
+      width: 60%;
+      height: 190px;
+      color:red;
+     
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg) translateY(0);
+    }
+    50% {
+        transform: rotate(180deg) translateY(-30px);
+    color:red;
+    }
+    100% {
+        transform: rotate(360deg) translateY(0);
+    }
+}
+
+
+
+
+/* ---------------------about */
+.about{
+    margin-left: 140px;
+    
+ 
+}
+.about h3{
+  
+    font-size: 40px;
+    margin-top: 100px;
+ 
+    
+}
+.about h2{
+    display: inline;
+    border-bottom: 2px dashed white;
+    padding-bottom: 10px;
+   
+}
+.about p{
+    margin-top:60px;
+    font-size: 20px;
+    line-height: 35px;
+    word-spacing: 5px;
+    font-family: "Crimson Text", serif;
+}
+
+.name span {
+    opacity: 0;
+     text-shadow: -2px 0 white, 0 2px white, 2px 0 white, 0 -2px white;
+    display: inline-block;
+    transform: translatex(40px);
+    animation: reveal 10s forwards;  
+    text-shadow: 0 0 8px rgba(255,255,255,0.5);
+}
+
+
+.name span:nth-child(1) { animation-delay: 0.2s; }
+.name span:nth-child(2) { animation-delay: 0.4s; }
+.name span:nth-child(3) { animation-delay: 0.7s; }
+.name span:nth-child(4) { animation-delay: 1s; }
+.name span:nth-child(5) { animation-delay: 1.3s;}
+.name span:nth-child(6) { animation-delay: 1.6s;}
+.name span:nth-child(7) { animation-delay: 1.9s;}
+.name span:nth-child(8) { animation-delay: 2s;}
+
+
+@keyframes reveal {
+    from {
+        opacity: 0;
+        transform: translatex(40px);
+        
+    }
+    to {
+        opacity: 1;
+        transform: translatex(0);
+        color:white
+    }
+}
+
+.diet1{
+    height: 120px;
+    width: 120px;
+    margin-left: 240px;
+}
+
+
+
+
+/* ------------------------------skill */
+.skill h2{
+ 
+    display: inline-block;
+    border-bottom: 2px dashed white;
+    padding-bottom: 10px;
+}
+h2{
+  
+    background-color:black;
+    margin-bottom: 0px;
+    color: white;
+}
+.row1{
+    width: 100%;
+    background-color: black;
+
+}
+.skill{
+    background-color: black;
+    color: white;
+    width: 100%;
+text-align: center;
+   
+}
+
+
+.carda{
+ 
+      background-color: black;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 80px;
+      gap: 70px;
+      width: 100%;
+
+}
+.carda .logo{
+    width: 100px;
+    height: 100px;
+    margin-top: 30px;
+   
+}
+.num1{
+    height:100px;
+    width:40px;
+    background-color:black;
+    position: absolute;
+    
+    left:-33px;
+    top:130px;
+}
+.num1 h1{
+     font-size:100px;
+     /* text-align: center; */
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: transparent;
+    background-color: black;
+    -webkit-text-stroke:2px white;
+}
+.card1{
+     border: 2px solid white;
+    border-radius: 15px;
+    text-align: center;
+    position: relative;
+    width: 250px;
+    height: 370px;
+    transition: 0.3s;
+    animation: rotatecard 5s ;
+    
+}
+@keyframes rotatecard {
+    from{
+        transform: rotateY(0deg);
+    }
+    to{
+         transform: rotateY(360deg);
+    }
+}
+
+.card1:hover{
+    transform: translateY(-45px);
+    
+  box-shadow: 0 15px 30px rgba(0,255,255,0.4);
+}
+
+.card1 h4{
+    position: absolute;
+    left: -10px;
+    top: 10px;
+    font-size: 60px;
+    color: rgba(255,255,255,0.2);
+}
+
+
+.card1 button{
+    margin-top: 30px;
+    padding: 8px 20px;
+    border-radius: 20px;
+    border: none;
+    background: #6366f1;
+    color: white;
+    border:1px solid  white;
+}
+.world{
+    width: 20px ;
+    height: 20px;
+    margin-right: 10px;
+}
+
+    /* ---------------------------------------project */
+
+    .projects{
+        background-color: black;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+       
+       
+    }
+     @keyframes port {
+        from{
+            left: -70%;
+        }
+        to{
+            left: 0;
+        }
+         
+    }
+    .bla{
+        text-align: center;
+        background-color: black;
+        color: white;
+        margin-bottom: 0px!important;
+        padding-top: 140px;
+    }
+    .bla h2{
+        margin-bottom: 0px;
+        display: inline-block;
+        border-bottom: 2px dashed white;
+        padding-bottom: 10px;
+    }
+
+    .global{
+        width: 500px;
+         position: relative;
+        animation: port 2s forwards ease-in;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .box{
+    width:300px;
+    height: 200px;
+    border-radius: 20px;
+    background-color: #1e3a5f;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   position: absolute;
+   cursor: pointer;
+   transform: rotate(4deg);
+  
+    
+    
+}
+
+
+
+@keyframes moveUpDown {
+     0%{ 
+    transform: translateY(0); 
+}
+     50%{
+         transform: translateY(-200px); 
+        }
+    100% {
+         transform: translateY(0);
+         }
+}
+.box1{
+   
+     position: relative;
+    top: -20px;
+    left: -20px;
+  
+}
+.box1:hover{
+ animation: moveUpDown 2s ease;
+ transform: rotate(4deg);
+}
+.box2{
+    box-shadow: 0px 4px 10px black, 0px 7px 10px lightblue;
+}
+img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+
+    /* ----------------------pro seco */
+.pro{
+width: 600px;
+height: 400px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+position: relative;
+animation: http 2s ease-in;
+align-items: start;
+
+}
+@keyframes http {
+    from{
+        right: -70%;
+    }
+    to{
+        right: 0;
+    }
+}
+.pro p{
+    margin-top: 30px;
+    line-height: 30px;
+    font-size: 20px;
+}
+.pro button{
+   border: none;
+   width: 24%;
+   padding: 10px;
+   border-radius: 10px;
+   font-size: 20px;
+   
+   margin-top: 20px;
+}
+.pro i{
+    font-size: 20px;
+   
+}
+     
+      
+
+
+
+.borrad{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.rad1{
+     width: 50px;
+    height: 50px;
+    border-top-right-radius: 73px;
+    background-color: gray;
+    border-bottom-left-radius: 276px;
+    margin-left:200px;
+    /* margin: auto; */
+}
+.borrad1{
+    
+    display: flex;
+    justify-content: space-between;
+}
+
+/* --------------------------education */
+.Education{
+    background-color: black;
+     display: flex;
+     justify-content: space-evenly;
+    align-items: center;
+    height:500px;
+}
+ 
+ 
+.edu{
+    text-align: center;
+    background-color: black;
+}
+.edu h2{
+   
+    background-color: black;
+    color: white;
+    margin-bottom: 0px;
+     display: inline-block;
+        border-bottom: 2px dashed white;
+        padding-bottom: 10px;
+}
+
+
+/* -------------------------cir1 */
+.circle10 {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  
+}
+
+.circle10 svg {
+  transform: rotate(60deg);
+}
+
+.circle10 circle {
+  fill: none;
+  stroke-width: 30;
+  stroke: #0c0c0c;
+}
+
+.circle10 .progress {
+  stroke: white;
+  stroke-dasharray: 440;
+   stroke-dashoffset: 170;
+   animation: progressanim 2s ease forwards;
+    transition:1s;
+    
+   
+}
+.circle10:hover{
+    transform:scale(1.1);
+    stroke: cyan;
+    filter: drop-shadow(0 0 10px cyan)
+        drop-shadow(0 0 20px cyan);
+}
+
+.text {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 20px;
+ 
+}
+@keyframes progressanim {
+    from{
+        stroke-dashoffset: 440;
+    }
+    to{
+        stroke-dashoffset: 176;
+    }
+    
+}
+.edu h3{
+    text-align: center;
+    margin-top: 30px;
+    color: white;
+}
+/* **********************cir 2 */
+
+.circle11 {
+  position: relative;
+  width: 150px;
+  height: 150px;
+ 
+}
+
+.circle11 svg {
+  transform: rotate(60deg);
+  
+}
+
+.circle11 circle {
+  fill: none;
+  stroke-width: 30;
+  stroke: #0c0c0c;
+}
+
+.circle11 .progress {
+  stroke: white;
+  stroke-dasharray: 480;
+   stroke-dashoffset: 170;
+     animation: progressanim 2s ease forwards;
+      transition:1s;
+     
+}
+.circle11:hover{
+    transform:scale(1.1);
+    stroke: cyan;
+    filter: drop-shadow(0 0 10px cyan)
+        drop-shadow(0 0 20px cyan);
+}
+
+/* *********************circ 3 */
+.circle12 {
+  position: relative;
+  width: 150px;
+  height: 150px;
+}
+
+.circle12 svg {
+  transform: rotate(60deg);
+
+}
+
+.circle12 circle {
+  fill: none;
+  stroke-width: 30;
+  stroke: #0c0c0c;
+}
+
+.circle12 .progress {
+  stroke: white;
+  stroke-dasharray: 560;
+   stroke-dashoffset: 170;
+     animation: progressanim 2s ease forwards;
+      transition:1s;
+    
+
+}
+.circle12:hover{
+    transform:scale(1.1);
+    stroke: cyan;
+    filter: drop-shadow(0 0 10px cyan)
+    drop-shadow(0 0 20px cyan);
+   
+
+
+}
+
+/* ***********************contact */
+.contact{
+    background-color: black;
+    color: white;
+      text-align: center;
+    
+}
+.contact h2{
+   
+    display: inline-block;
+        border-bottom: 2px dashed white;
+        padding-bottom: 10px;
+}
+.icon{
+    width: 250px;
+    height: 250px;
+    margin-top:40px;
+    border-radius: 50%;
+    padding: 60px;
+    border: 40px double black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    
+
+}
+.icon::before{
+    
+     transition: 0.5s;
+     transform: rotatex(180deg);
+    
+}
+.icon:hover{
+    transform: scale(1.1);
+    box-shadow: 0 0 20px lime ;
+    transform: rotatey(180deg);
+}
+.doubcol{
+    background-image: linear-gradient(black ,rgb(8, 224, 159));
+}
+.doubins{
+    color: white;
+     background-image: linear-gradient(black, rgb(178, 236, 16));
+}
+.doubin{
+    color: white;
+     background-image: linear-gradient(black, rgb(240, 7, 85));
+}
+
+/* ----------facebook */
+.doubfac{
+    background-image: linear-gradient(black ,rgba(92, 39, 190, 0.658));
+}
+.doubfac i{
+    color: blue;
+  
+}
+/* -----------------whatsapp */
+.doubwha{
+     background-image: linear-gradient(black ,rgba(8, 189, 119, 0.658));
+}
+.doubwha i{
+    color: green;
+}
+/* -------------mail */
+.doubm{
+      background-image: linear-gradient(black ,rgba(230, 215, 6, 0.658));
+}
+.doubm i{
+     background: linear-gradient(to bottom, red , blue ,yellow);
+ 
+ 
+}
+i{
+    font-size: 38px;
+}
+   
+   
+ .doubcol i{
+     color: rgb(88, 215, 247);
+    
+ }
+ .doubin i{
+    color: white;
+    width: 40px;
+    font-size: 30px;
+    padding: 5px;
+    border-radius: 10px;
+    background-image:linear-gradient(to bottom,blue ,rgb(168, 21, 168) ,red,yellow);
+ }
+.contact img{
+       width: 55px;
+       height: 30px;
+       margin-top: 10px;
+      
+}
+.iconoverr{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    position: relative;
+    animation: details 5s;
+   
+  
+}
+@keyframes details {
+     from{
+        left: -90%;
+        transform: rotateY(0deg);
+     }
+     to {
+        left: 0;
+        transform: rotateY(360deg);
+     }
+    
+}
+
+@media only screen and (min-width:800px) and (max-width:1100px){
+.square{
+    flex-wrap: wrap;
+}
+.diet1 {
+    
+    margin-left: 60px;
+}
+.diet {
+   
+    width: 24%;
+    
+}
+.square .doubsquare {
+   
+    margin-left: 60px;
+}
+.vector {
+    width: 100%;
+}
+    
+.projects{
+    flex-wrap: wrap;
+}
+.rad2 {
+    
+    margin-top: 94px;
+}
+.rad3{
+    margin-top: 94px;
+}
+.card1{
+    height: 400px;
+}
+.projects{
+    padding-top: 100px;
+}
+.pro{
+    align-items: center;
+    width:80%;
+}
+.karthi{
+    width: 100%;
+}
+.about{
+    margin-left: 0px;
+}
+}
+
+
+@media only screen and (min-width:600px) and (max-width:800px){
+    .square{
+    flex-wrap: wrap;
+}
+.diet1 {
+   
+    margin-left: 60px;
+}
+.diet {
+   
+    width: 24%;
+   
+}
+.square .doubsquare {
+    
+    margin-left: 60px;
+}
+.vector {
+    width: 100%;
+}
+   
+.projects{
+    flex-wrap: wrap;
+}
+.rad2 {
+    
+    margin-top: 94px;
+}
+.rad3{
+    margin-top: 94px;
+}
+.card1{
+    height: 400px;
+}
+.projects{
+    padding-top: 100px;
+}
+.pro{
+    align-items: center;
+    width:80%;
+}
+.karthi{
+    width: 100%;
+}
+.about{
+    margin-left: 0px;
+}
+.iconoverr{
+    flex-wrap:wrap ;
+    gap: 30px;
+}
+
+.pro button{
+    width: 35%;
+}
+.row1{
+    display: flex;
+}
+.shad{
+    display: flex;
+}
+.fulldiv{
+    background-size: 700px 500px;
+
+
+}
+}
+
+@media only screen and (min-width:300px) and (max-width:600px){
+    .square{
+    flex-wrap: wrap;
+    padding: 20px;
+}
+.diet1 {
+    height:88px;
+    width:88px;
+    margin-left: 84px;
+    margin-top: 30px;
+}
+.diet {
+    margin-left: 67px;
+    width: 45%;
+    height: 135px;
+    margin-top: 30px;
+}
+.square .doubsquare {
+    width: 100px;
+    height: 80px;
+    margin-left: 60px;
+}
+.vector {
+    width: 100%;
+}
+   
+.projects{
+    flex-wrap: wrap;
+}
+.rad2 {
+    
+    margin-top: 94px;
+}
+.rad3{
+    margin-top: 94px;
+}
+.card1{
+    height: 400px;
+}
+.projects{
+    padding-top: 100px;
+}
+.pro{
+    align-items: center;
+    width:80%;
+    margin-top: 90px;
+}
+.karthi{
+    width: 100%;
+    padding: 20px;
+}
+.about{
+    margin-left: 0px;
+}
+.iconoverr{
+    flex-wrap:wrap ;
+    gap: 30px;
+}
+
+.pro button{
+    width: 55%;
+}
+.Education{
+    gap: 100px;
+    flex-wrap: wrap;
+   margin-top: 62px;
+   height: 645px;
+}
+.karthi button{
+    width:53%;
+}
+.edu{
+    padding-top: 50px;
+}
+.contact{
+    padding-top: 35%;
+}
+
+
+}
+@media only screen and (min-width:700px) and (max-width:1270px) {
+    .con{
+        margin-left:50px;
+    }
+
+   
+    .space{
+
+padding-left: 2.5rem!important;
+    
+}
+}
+
+
